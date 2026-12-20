@@ -1,10 +1,17 @@
-- 👋 Hi, I’m @uddwi
-- 👀 I’m interested in Devops and security
-- 🌱 I’m currently learning Docker and Jenkins
-- 💞️ I’m looking to collaborate on Devops related project.
-- 📫 How to reach me: Mail me on: dwibediuday@gmail.com
+# Hi, I'm Uday 👋
 
-<!---
-uddwi/uddwi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Linux & Cloud Infrastructure Engineer based in Surat, India.
+I run production Linux servers on AWS, GCP and DigitalOcean, with a focus on the Magento and MERN hosting.
+
+## What I work with
+Linux (Ubuntu) · AWS · Nginx · PHP-FPM · Redis · MySQL/MariaDB · Docker · Bash · Python · Git · Prometheus labs · Terraform · Grafana · Ansible   
+
+## What I'm building (30-day lab series)
+- Magento-style stack in Docker Compose (separate Redis cache/session, PHP-FPM pools)
+- AWS infrastructure with Terraform
+- Monitoring with Prometheus and Grafana
+- Server hardening with Ansible
+- Backup and restore automation
+
+## Reach me
+📧 dwibediuday@gmail.com · 💼 linkedin.com/in/udaydwibedi
